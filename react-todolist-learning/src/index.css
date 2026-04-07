@@ -1,0 +1,30 @@
+/* src/index.css */
+
+/* 1. 基础重置：消除浏览器自带的边距 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  /* 确保身体占满全屏，这样背景色才能铺满 */
+  min-height: 100vh;
+  width: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+#root {
+  /* 2. 核心修改：让根节点占满 100% 宽度 */
+  width: 100%;
+  min-height: 100vh;
+  /* 移除之前的 1126px 限制 */
+}
+
+/* 3. 链接和基础颜色 */
+a {
+  text-decoration: none;
+  color: inherit;
+}
