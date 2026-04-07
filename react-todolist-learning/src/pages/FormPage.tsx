@@ -80,7 +80,7 @@ const FormPage: React.FC = () => {
             agreement: false,
           }}
         >
-          <Divider orientation="left">基本信息</Divider>
+          <Divider titlePlacement="left">基本信息</Divider>
           <Space direction="vertical" style={{ width: '100%' }}>
             <Form.Item
               name="username"
